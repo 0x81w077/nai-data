@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-03T20:36:23.724399+00:00",
- "as_of": "2026-12-03T14:00:00+00:00",
- "newest_reading_at": "2026-12-03T18:00:00+00:00",
+ "generated_at": "2026-12-05T23:38:07.560966+00:00",
+ "as_of": "2026-12-05T17:00:00+00:00",
+ "newest_reading_at": "2026-12-05T21:00:00+00:00",
  "data_delay_hours": 6.6,
  "delayed": false,
  "share_reporting_at_as_of": 0.26,
@@ -10,8 +10,8 @@
  "horizon_hours": 24,
  "note": "Research forecast, not an official index. Between-station values are estimates (inverse-distance weighting).",
  "stations_total": 21,
- "stations_online": 20,
+ "stations_online": 21,
  "stations_with_forecast": 6,
- "citywide_pm25_mean": 34.3,
- "worst_now": "Nairobi City Hall"
+ "citywide_pm25_mean": 30.8,
+ "worst_now": "Fire Station, Nairobi"
 }
