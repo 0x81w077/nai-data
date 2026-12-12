@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-06T00:28:41.666230+00:00",
- "as_of": "2026-12-05T17:00:00+00:00",
- "newest_reading_at": "2026-12-05T22:00:00+00:00",
- "data_delay_hours": 7.5,
+ "generated_at": "2026-12-12T07:09:22.787397+00:00",
+ "as_of": "2026-12-12T01:00:00+00:00",
+ "newest_reading_at": "2026-12-12T04:00:00+00:00",
+ "data_delay_hours": 6.2,
  "delayed": false,
- "share_reporting_at_as_of": 0.26,
+ "share_reporting_at_as_of": 0.38,
  "delay_note": null,
  "aqi_scale": "US EPA (2024 PM2.5 breakpoints)",
  "horizon_hours": 24,
  "note": "Research forecast, not an official index. Between-station values are estimates (inverse-distance weighting).",
  "stations_total": 67,
- "stations_online": 21,
- "stations_offline": 46,
- "stations_with_forecast": 6,
- "citywide_pm25_mean": 22.0,
- "worst_now": "Fire Station, Nairobi"
+ "stations_online": 61,
+ "stations_offline": 6,
+ "stations_with_forecast": 21,
+ "citywide_pm25_mean": 33.5,
+ "worst_now": "Kayole 1"
 }

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="55 40 160 135" role="img" aria-label="NaiAir wind mark">
+  <g fill="none" stroke="#FF5A00" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" transform="translate(45 10)">
+    <path d="M 45 76 L 100 76 A 18 18 0 0 0 118 58 A 18 18 0 0 0 100 40 A 18 18 0 0 0 82 58" />
+    <path d="M 18 98 L 140 98 A 20 20 0 0 0 160 78 A 20 20 0 0 0 140 58" />
+    <path d="M 45 120 L 115 120 A 18 18 0 0 1 133 138 A 18 18 0 0 1 115 156 A 18 18 0 0 1 97 138" />
+  </g>
+</svg>
